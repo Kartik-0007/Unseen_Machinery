@@ -1,5 +1,7 @@
 # The Unseen Machinery – Where Intent Goes to Wait
 
+The Unseen Machinery is an intelligent organisational request management system that streamlines request submission, approval routing, and tracking. It features automated workflows, request visibility, and fuzzy duplicate-person detection to improve efficiency, transparency, and decision-making.
+
 A hackathon prototype for organisational request understanding, approval routing, request visibility and fuzzy duplicate-person detection.
 
 ## Requirements
