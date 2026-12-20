@@ -1,0 +1,4 @@
+{% extends 'base.html' %}{% block title %}Sign in · The Unseen Machinery{% endblock %}{% block content %}
+<div class="row justify-content-center align-items-center login-wrap"><div class="col-lg-5"><h1 class="display-5 fw-bold">Where intent<br><span class="accent">goes to wait.</span></h1><p class="lead text-secondary">Make every request, decision and handoff visible.</p>
+<div class="card panel p-4 mt-4"><h4 class="mb-3">Sign in</h4><form method="post"><label class="form-label">Email</label><input class="form-control mb-3" type="email" name="email" required placeholder="you@organisation.com"><label class="form-label">Password</label><input class="form-control mb-3" type="password" name="password" required><button class="btn btn-primary w-100">Sign in</button></form>
+<p class="small text-secondary mt-3 mb-0">First time? Configure MySQL, import database/schema.sql, then visit <code>/setup-demo</code>.</p></div></div></div>{% endblock %}
